@@ -1,1 +1,0 @@
-https://polymerelements.github.io/app-layout/
