@@ -1,1 +1,1 @@
-![](https://files.slack.com/files-tmb/T053JPMJZ-F4F9D61EF-6b81a8d7b8/screencapture-127-0-0-1-14444-page-ef7abece-e32f-4f93-9598-6b4a1d3e4d22-1488979442892_1024.png)
+https://files.slack.com/files-tmb/T053JPMJZ-F4F9D61EF-6b81a8d7b8/screencapture-127-0-0-1-14444-page-ef7abece-e32f-4f93-9598-6b4a1d3e4d22-1488979442892_1024.png
